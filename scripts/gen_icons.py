@@ -168,6 +168,38 @@ def icon_recommender():
     return "".join(parts)
 
 
+def icon_techsage():
+    # decision tree: the path to the recommended stack lights up
+    edges = ["M36 17V27", "M36 27L20 39", "M36 27L52 39", "M52 39L43 54", "M52 39L60 54"]
+    hot = "M36 17V27L52 39L43 54"
+    parts = [f'<path d="{d}" fill="none" stroke="{BORDER}" stroke-width="2" stroke-linecap="round"/>' for d in edges]
+    parts.append(
+        f'<path d="{hot}" fill="none" stroke="{GREEN}" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round" '
+        f'stroke-dasharray="50"><animate attributeName="stroke-dashoffset" values="50;0;0;50" keyTimes="0;.4;.9;1" '
+        f'dur="4s" repeatCount="indefinite"/></path>'
+    )
+    for x, y, c in [(36, 15, GREEN), (20, 40, MUTED), (52, 39, GREEN), (60, 55, MUTED)]:
+        parts.append(f'<circle cx="{x}" cy="{y}" r="4.6" fill="{PANEL}" stroke="{c}" stroke-width="2"/>')
+    parts.append(f'<rect x="37.5" y="49.5" width="11" height="11" rx="2.5" fill="{ORANGE}"/>')
+    return "".join(parts)
+
+
+def icon_firemap():
+    # folded map with hotspots pulsing at different times
+    parts = [
+        f'<path d="M13 20l15-6 16 6 15-6v38l-15 6-16-6-15 6z" fill="none" stroke="{GREEN}" stroke-width="2" stroke-linejoin="round"/>',
+        f'<path d="M28 14v38M44 20v38" stroke="{BORDER}" stroke-width="2"/>',
+    ]
+    for i, (x, y, r) in enumerate([(21, 31, 3), (36, 28, 4), (35, 43, 2.6), (52, 38, 3.4)]):
+        parts.append(
+            f'<circle cx="{x}" cy="{y}" r="{r}" fill="{ORANGE}"/>'
+            f'<circle cx="{x}" cy="{y}" r="{r}" fill="none" stroke="{ORANGE}" stroke-width="1.4">'
+            f'<animate attributeName="r" values="{r};{r + 6}" dur="2.4s" begin="{i * 0.5}s" repeatCount="indefinite"/>'
+            f'<animate attributeName="opacity" values=".9;0" dur="2.4s" begin="{i * 0.5}s" repeatCount="indefinite"/></circle>'
+        )
+    return "".join(parts)
+
+
 header("about", "terminal", "about_me", "// cat about_me.py")
 header("toolbox", "layers", "toolbox", "// ls /usr/local/bin")
 header("projects", "cube", "projects", "// things I've shipped")
@@ -181,4 +213,6 @@ tile("wellnez", icon_heart(), "Heart pulse icon")
 tile("lyricshub", icon_music(), "Music icon")
 tile("layout", icon_layout(), "Mobile layout icon")
 tile("recommender", icon_recommender(), "Recommender system icon")
+tile("techsage", icon_techsage(), "Decision tree icon")
+tile("firemap", icon_firemap(), "Hotspot map icon")
 print("ok")

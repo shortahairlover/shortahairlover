@@ -6,7 +6,7 @@
 
 <p align="center">
   <a href="https://github.com/shortahairlover">
-    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=600&lines=Informatics+student+%40+Telkom+University;Cloud+%26+AI+enthusiast;Automating+boring+work+with+bots+%26+pipelines;Training+diffusion+models+from+scratch;Building+recommender+systems" alt="Typing SVG" />
+    <img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=20&pause=1200&color=39D353&center=true&vCenter=true&width=600&lines=Cloud+engineer+%2F+full-stack+developer;Informatics+student+%40+Telkom+University;Automating+boring+work+with+bots+%26+pipelines;Training+diffusion+models+from+scratch;Building+recommender+systems;Mapping+wildfires+with+NASA+data" alt="Typing SVG" />
   </a>
 </p>
 
@@ -18,8 +18,12 @@
 </p>
 
 <p align="center">
+  <a href="https://shortahairlover.github.io/"><img src="https://img.shields.io/badge/visit_my_portfolio-shortahairlover.github.io-39D353?style=for-the-badge&labelColor=161B22" alt="Visit my portfolio: shortahairlover.github.io" /></a>
+</p>
+
+<p align="center">
   I'm an Informatics undergrad at <b>Telkom University</b> who likes turning manual, repetitive work into something that runs by itself.<br/>
-  Lately that means <b>cloud-hosted automation</b> (AWS EC2, Telegram bots, Microsoft Graph) and <b>generative AI</b> (building a DDPM from scratch in PyTorch).
+  Lately that means <b>cloud-hosted automation</b> (AWS EC2, Telegram bots, Microsoft Graph), <b>full-stack web apps</b>, and <b>machine learning</b> projects, from a diffusion model to recommender systems.
 </p>
 
 ---
@@ -32,9 +36,12 @@ class Naufal:
     based_in = "Sidoarjo, East Java, Indonesia"
     study    = "B.Sc. Informatics @ Telkom University (2023 - 2027)"
 
-    focus = ["Cloud Infrastructure", "AI / Machine Learning", "Workflow Automation"]
+    focus = ["Cloud Engineering", "Full-stack Web", "Machine Learning"]
 
     recently_did = [
+        "Built TechSage, a rule-based recommender that picks a tech stack for your project",
+        "Mapped 125k+ fire hotspots across Indonesia's 34 provinces, 2019 vs 2023",
+        "Designed and shipped my own portfolio site",
         "Built a Telegram bot on AWS EC2 that writes straight into SharePoint (Telkomsel internship)",
         "Trained a class-conditional DDPM from scratch on CIFAR-10, reaching FID 16.43",
         "Compared CF and Matrix Factorization recommenders on MovieLens and Goodbooks",
@@ -52,22 +59,23 @@ class Naufal:
 <table>
   <tr>
     <td align="center" width="25%"><b>Cloud & DevOps</b></td>
-    <td><img src="https://skillicons.dev/icons?i=aws,gcp,linux,bash,docker,githubactions,nginx&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=aws,gcp,linux,bash,githubactions&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>AI & Data</b></td>
     <td>
-      <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn,tensorflow&theme=dark" /><br/>
+      <img src="https://skillicons.dev/icons?i=python,pytorch,sklearn&theme=dark" /><br/>
       <img src="https://img.shields.io/badge/NumPy-013243?style=flat-square&logo=numpy&logoColor=white" />
       <img src="https://img.shields.io/badge/Pandas-150458?style=flat-square&logo=pandas&logoColor=white" />
       <img src="https://img.shields.io/badge/Jupyter-F37626?style=flat-square&logo=jupyter&logoColor=white" />
+      <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white" />
       <img src="https://img.shields.io/badge/Google_Colab-F9AB00?style=flat-square&logo=googlecolab&logoColor=black" />
       <img src="https://img.shields.io/badge/Gemini_API-8E75B2?style=flat-square&logo=googlegemini&logoColor=white" />
     </td>
   </tr>
   <tr>
     <td align="center"><b>Web</b></td>
-    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,laravel,php,tailwind,html,css&theme=dark" /></td>
+    <td><img src="https://skillicons.dev/icons?i=react,nextjs,nodejs,ts,js,flask,laravel,php,tailwind,html,css&theme=dark" /></td>
   </tr>
   <tr>
     <td align="center"><b>Mobile & Backend</b></td>
@@ -82,6 +90,25 @@ class Naufal:
 <img src="assets/headers/projects.svg" alt="projects" width="100%" />
 
 <table>
+  <tr>
+    <td width="50%" valign="top">
+      <img src="assets/icons/techsage.svg" width="52" height="52" alt="" />
+      <h3><a href="https://github.com/shortahairlover/techsage">techsage</a></h3>
+      <img src="https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white" />
+      <img src="https://img.shields.io/badge/Knowledge--based-39D353?style=flat-square" />
+      <img src="https://img.shields.io/badge/pytest-0A9EDC?style=flat-square&logo=pytest&logoColor=white" />
+      <p>A <b>knowledge-based recommender</b> that helps developers pick a tech stack. It asks 12 questions about the project, filters 32 stacks with expert rules, then ranks what is left by your priorities (MAUT). Every pick comes with its reasons, and when nothing fits it suggests which requirement to loosen.</p>
+      <p><b>Stack:</b> Python, Flask, JavaScript, CSS, pytest</p>
+    </td>
+    <td width="50%" valign="top">
+      <img src="assets/icons/firemap.svg" width="52" height="52" alt="" />
+      <h3><a href="https://github.com/shortahairlover/indonesia-fire-poverty-map">indonesia-fire-poverty-map</a></h3>
+      <img src="https://img.shields.io/badge/GeoPandas-139C5A?style=flat-square&logo=geopandas&logoColor=white" />
+      <img src="https://img.shields.io/badge/data-NASA_FIRMS-FF9F43?style=flat-square" />
+      <p>Geospatial analysis of <b>wildfires and poverty</b> across 34 Indonesian provinces, combining NASA satellite hotspots with national statistics. Hotspots fell <b>44%</b> from 2019 to 2023 but rose 56% in Papua, and fires showed no correlation with poverty at province level. Includes choropleths, KDE, a cartogram and an animated monthly map.</p>
+      <p><b>Stack:</b> Python, GeoPandas, geoplot, Cartopy, mapclassify</p>
+    </td>
+  </tr>
   <tr>
     <td width="50%" valign="top">
       <img src="assets/icons/ddpm.svg" width="52" height="52" alt="" />
@@ -126,7 +153,7 @@ class Naufal:
       <h3><a href="https://github.com/shortahairlover/LyricsHub">LyricsHub</a></h3>
       <img src="https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white" />
       <img src="https://img.shields.io/badge/Genius_API-FFFF64?style=flat-square&logo=genius&logoColor=black" />
-      <p>A lyrics search site built on the Next.js App Router. Search for a song, open its lyrics on a dynamic <code>/lyrics/[artist]/[title]</code> page and save it to your favorites. A server-side API route proxies the Genius API so the key stays off the client.</p>
+      <p>A lyrics search site built on the Next.js App Router. Search for a song, open its lyrics on a dynamic <code>/lyrics/[artist]/[title]</code> page. A server-side API route searches Genius and extracts the lyrics.</p>
       <p><b>Stack:</b> Next.js, React, Tailwind CSS, Genius API</p>
     </td>
     <td width="50%" valign="top">
@@ -160,7 +187,7 @@ class Naufal:
 |          Community Contributor @ Dicoding Indonesia
 |          Learned the basics of Google Cloud Platform (certified)
 |
-* 0e1d9c8  Aug 2023
+* 0e1d9c8  2023
 |          Started B.Sc. Informatics @ Telkom University
 |
 * 9b2f6a0  Jul 2022 - Dec 2022
@@ -190,6 +217,7 @@ class Naufal:
 <img src="assets/headers/contact.svg" alt="contact" width="100%" />
 
 <p align="center">
+  <a href="https://shortahairlover.github.io/"><img src="https://img.shields.io/badge/Portfolio-161B22?style=for-the-badge&logo=githubpages&logoColor=39D353" alt="Portfolio" /></a>
   <a href="https://www.linkedin.com/in/naufal-rafif-hidayat-80309a2a2/" target="_blank"><img src="https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white" /></a>
   <a href="mailto:naufalraf21@gmail.com"><img src="https://img.shields.io/badge/naufalraf21@gmail.com-161B22?style=for-the-badge&logo=gmail&logoColor=FF9F43" /></a>
   <a href="https://github.com/shortahairlover" target="_blank"><img src="https://img.shields.io/badge/GitHub-161B22?style=for-the-badge&logo=github&logoColor=39D353" /></a>
